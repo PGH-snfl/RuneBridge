@@ -1,0 +1,27 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--enable-unsafe-swiftshader']})
+ try{
+ const p=await b.newPage({viewport:{width:412,height:850},hasTouch:true}),errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ await p.goto('http://127.0.0.1:8084/')
+ await p.click('#play')
+ await p.waitForFunction(()=>document.querySelector('#loading').hidden)
+ const box=await p.locator('.card').first().boundingBox()
+ await p.mouse.move(box.x+20,box.y+20);await p.mouse.down();await p.mouse.move(105,467,{steps:3});await p.mouse.up()
+ await p.waitForFunction(()=>state.units.some(u=>!u.t&&u.i===11))
+ await p.click('#pause')
+ await p.screenshot({path:'reviews/pause.png'})
+ const frame=await p.evaluate(()=>state.frame)
+ await p.waitForTimeout(550);assert.equal(await p.evaluate(()=>state.frame),frame)
+ await p.click('#resume');await p.click('#sound');await p.click('#camera')
+ await p.waitForFunction(()=>state.frame>153)
+ console.log(await p.evaluate(()=>[prefs.sound,state.frame,state.units.map(u=>[u.i,u.hp,u.hits])]))
+ await p.screenshot({path:'reviews/battle.png'})
+ await p.setViewportSize({width:850,height:412});await p.waitForTimeout(650)
+ await p.screenshot({path:'reviews/wide.png'})
+ await p.click('#pause');await p.click('#reset')
+ await p.waitForFunction(()=>state.frame===0&&!paused)
+ assert.deepEqual(errors,[]);console.log('PASS')
+ }finally{await b.close()}
+})()

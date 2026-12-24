@@ -1,0 +1,82 @@
+{
+  "model": "astral-1",
+  "seat": 1,
+  "seed": 1,
+  "frame": 498,
+  "energy": 6,
+  "hand": [
+    "볼트",
+    "설아",
+    "카이르",
+    "네리아"
+  ],
+  "examples": [
+    {
+      "scenario": "clear",
+      "card": null,
+      "command": null
+    },
+    {
+      "scenario": "enemyLeft",
+      "card": "볼트",
+      "command": {
+        "t": 1,
+        "p": 0,
+        "x": 97,
+        "y": 263.7
+      }
+    },
+    {
+      "scenario": "enemyRight",
+      "card": "볼트",
+      "command": {
+        "t": 1,
+        "p": 0,
+        "x": 323,
+        "y": 263.7
+      }
+    },
+    {
+      "scenario": "allyLeft",
+      "card": "카이르",
+      "command": {
+        "t": 1,
+        "p": 2,
+        "x": 97,
+        "y": 317
+      }
+    },
+    {
+      "scenario": "allyRight",
+      "card": "카이르",
+      "command": {
+        "t": 1,
+        "p": 2,
+        "x": 323,
+        "y": 317
+      }
+    },
+    {
+      "scenario": "runeLeft",
+      "card": "카이르",
+      "command": {
+        "t": 1,
+        "p": 2,
+        "x": 97,
+        "y": 317
+      }
+    },
+    {
+      "scenario": "runeRight",
+      "card": "카이르",
+      "command": {
+        "t": 1,
+        "p": 2,
+        "x": 323,
+        "y": 317
+      }
+    }
+  ],
+  "tested": 13870,
+  "heroes": 12
+}

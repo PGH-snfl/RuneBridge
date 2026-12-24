@@ -1,0 +1,58 @@
+#lobby #choose{background:none;box-shadow:none;border:none;padding:0;text-shadow:inherit}
+#choose:hover{text-decoration:underline}
+#modes{margin:auto;color:#eff7ff;width:min(690px,94vw);max-height:94dvh;padding:clamp(14px,3vw,30px);scrollbar-width:thin}
+#modes,#modes *,#panel,#panel *{touch-action:pan-y}
+#modes::backdrop{background:#03051ab8;backdrop-filter:blur(7px)}
+#modes header,#identity{display:flex;justify-content:space-between;align-items:center;gap:9px}
+#modes h2{color:#ffe3b5}#modes h3{font-size:16px;color:#c2e8ff;margin:20px 0 10px}
+#modes p{line-height:1.6;color:#c2d1ef;font-size:14px;margin:12px 0;word-break:keep-all}
+#modes button{padding:9px 13px}#modes button:disabled{opacity:.52}
+#places,#kinds{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+#kinds{grid-template-columns:repeat(4,1fr)}
+#places button{position:relative;aspect-ratio:.675;padding:0;overflow:hidden}
+#places img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#places span{position:absolute;bottom:0;left:0;width:100%;padding:26px 0 10px;background:linear-gradient(transparent,#070822ec 42%);font-size:15px}
+#places button[aria-pressed=true],#kinds button[aria-pressed=true]{color:#fff5c9;border-color:#ffe89d;box-shadow:0 0 0 1px #ffcc72,0 0 15px #43bfff;background:#23407a}
+#places button:not([aria-pressed=true]) img{filter:saturate(.72) brightness(.74)}
+#kinds button{padding:10px 0;font-size:15px}
+#identity input{background:#080b24;color:white;min-width:0;flex:1;padding:9px;font:inherit;border:1px solid #506caa}
+#ranks{max-height:116px;overflow:auto;font-size:14px;line-height:1.8}
+#heroData{margin-top:8px;font-size:13px;line-height:1.65;color:#f5d4a5}
+#lobby .slot,#lobby .slot *{touch-action:none}
+.dragPortrait{position:fixed;pointer-events:none;z-index:22;width:78px;aspect-ratio:1;translate:-50% -58%;rotate:-6deg;border:2px solid #9df8ff;box-shadow:0 5px 25px #000b}
+.slot.over{outline:3px solid #ffe193}
+#modeTag{pointer-events:none;position:fixed;left:50%;transform:translateX(-50%);top:68px;max-width:98vw;text-align:center;white-space:nowrap;color:#fff0b1;background:#080f35df;padding:5px 12px;border-bottom:1px solid #e3c794;font-size:13px}
+#panel section{max-height:94dvh;overflow:auto;margin:auto;scrollbar-width:thin}
+#panel section:has(#results:not(:empty)){width:min(430px,94vw)}
+#results:not(:empty){border-top:1px solid var(--line);padding-top:12px;margin-top:12px;color:#d9eeff;font-size:14px}
+#results div{display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:5px 0}
+#results div:first-child{color:#ffc982}
+#panel section:has(#results:not(:empty)) h2{color:#fff2bc;animation:result .52s ease-out}
+@keyframes result{from{scale:1.36;opacity:.1;filter:blur(6px)}}
+#settingsPage .row{min-height:clamp(46px,6.6vh,65px)}
+#settingsPage{margin-top:1vh}
+@media(max-width:600px){
+ #modes h2{font-size:22px}#modes h3{margin-top:14px}
+ #kinds{grid-template-columns:1fr 1fr}#places{gap:5px}
+ #places span{font-size:12px;white-space:pre-line;padding:22px 0 4px;line-height:1.22}
+ #modes footer button,#identity button{font-size:14px;padding:8px}
+ #heroData{font-size:12px;margin-top:4px}
+ #modeTag{top:58px;font-size:12px}
+ #lobby #choose{font-size:13px}
+}
+@media(max-height:600px){#lobby #choose{margin-top:5px;padding-block:2px}#modeTag{top:auto;bottom:4px;left:30%;font-size:11px}}
+@media(prefers-reduced-motion:reduce){#panel section h2{animation:none!important}}
+@media(min-width:901px) and (min-aspect-ratio:13/10) and (min-height:566px){
+ #modeTag{top:calc(3vh + 60px);left:auto;right:2.6vw;transform:none}
+}
+#panel section:has(#results:not(:empty)){background:linear-gradient(120deg,#0f1638ea,#1b1245c7),url(art/void.png) center/cover}
+#moves button,#moves [aria-pressed=true]{font-size:14px;padding:8px clamp(3px,1vw,9px);white-space:nowrap}
+#heroDesc{cursor:pointer;list-style:none}
+#heroDesc:hover{text-decoration:underline}
+#turn #display{touch-action:pan-y;cursor:grab}
+#turn #display:active{cursor:grabbing}
+@media(max-width:680px){#moves{gap:4px}#moves button,#moves [aria-pressed=true]{padding:8px 3px;font-size:clamp(11px,3.5vw,13px)}}
+#variantBox{color:#ffddab;font-size:14px;margin-block:14px}
+#variantBox label{display:flex;align-items:center;gap:8px;cursor:pointer}
+#variant{accent-color:#356fbc;margin:0;width:17px;height:17px}
+#variantBox #bonus{font-size:13px;color:#aee7ff}

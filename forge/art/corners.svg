@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+ <defs>
+  <linearGradient id="m" x2=".7" y2=".8"><stop stop-color="#fffcdf"/><stop offset=".22" stop-color="#da904e"/><stop offset=".42" stop-color="#fff0b0"/><stop offset=".62" stop-color="#b47746"/><stop offset=".83" stop-color="#ffe194"/><stop offset="1" stop-color="#713d33"/></linearGradient>
+  <g id="c">
+   <path fill="#151738" d="M0 0H46L34 6H16L6 16V34L0 46Z"/>
+   <path fill="url(#m)" d="M0 0H46L31 4H14L3 15V31L0 46ZM5 5L5 11 11 5Z" fill-rule="evenodd"/>
+   <path fill="#3985bb" d="M6 35L8 17 17 8 35 6 22 10 10 22Z"/>
+   <path fill="#deffff" d="M9 20L11 11 20 9 17 14Z"/>
+   <path fill="#1fbefc" d="M9 20L14 14 20 9 17 17Z"/>
+  </g>
+ </defs>
+ <path fill="none" stroke="#536bbb" stroke-width="3" d="M2 2H106V106H2Z"/>
+ <path fill="none" stroke="#d0ebff" stroke-width="1" d="M1 1H107V107H1Z"/>
+ <use href="#c"/><use href="#c" transform="translate(108) scale(-1 1)"/>
+ <use href="#c" transform="translate(0 108) scale(1 -1)"/><use href="#c" transform="translate(108 108) scale(-1)"/>
+</svg>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>룬브릿지 · 일반 공격과 궁극기</title>
+<style>
+@font-face{font-family:rune;src:url(../art/NanumSquareB.ttf)}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1240px;background:linear-gradient(#05081dc9,#060919fa 80vh),url(../art/void.png) center top/100% auto no-repeat,#060919;color:#f5f8ff;padding:clamp(14px,3vw,40px);font:16px/1.55 rune,sans-serif;word-break:keep-all}
+header{padding:22px 0}
+small,a,figcaption{color:#8eeaff}
+small{letter-spacing:.25em}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(25px,4vw,46px);color:#fff1d7}
+h2{padding-top:22px;margin-top:35px;border-top:1px solid #4c5484;font-size:23px}
+p{color:#c2d3f7;margin:9px 0 18px;max-width:880px}
+figcaption{font-size:15px;margin:8px 0}
+img,video{display:block;width:100%;height:auto;border-radius:5px;border:1px solid #536192}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.film{grid-template-columns:2.75fr 1fr}
+.maps{grid-template-columns:repeat(5,1fr);gap:12px}
+.trio{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.film,section,.trio{grid-template-columns:1fr}.maps{grid-template-columns:1fr 1fr}.phone{max-width:365px;margin:auto}}
+.table{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{text-align:right;border-bottom:1px solid #455286;padding:10px}th,td:nth-child(3){color:#97eaff}td:first-child,th:first-child{text-align:left;background:#131c3c;position:sticky;left:0}tr:hover{background:#344066}
+</style>
+<header><small>RUNEBRIDGE</small><h1>일반 공격과 궁극기</h1>
+<p>두 번의 일반 공격 뒤에 궁극기가 발동합니다. 도감에서 공격과 궁극기를 번갈아 선택해 준비 동작부터 타격까지 느리게 확인해 보세요.</p>
+<a href="http://127.0.0.1:8084/">로컬 게임 열기</a>　<a href="#balance">밸런스 결과</a>　<a href="#maps">전장 보기</a>　<a href="#compare">변경 전후</a></header>
+<section class="film"><figure><figcaption>영웅 12명 · 걷기, 일반 공격, 궁극기</figcaption>
+<video controls muted playsinline src="heroes.mp4" poster="motion-0.png"></video></figure>
+<figure class="phone"><figcaption>무라딘 대전 · 6.9초 초강타</figcaption>
+<video controls playsinline src="muradin.mp4" poster="hammer-strike.png"></video></figure></section>
+<h2 id="maps">다섯 전장</h2>
+<p>AI 대전과 자유 연습에서 선택 규칙을 켜면 전장 효과, 상성과 아군 조합이 적용됩니다. 이미지를 누르면 큰 화면으로 볼 수 있습니다.</p>
+<section class="maps" id="fields"></section>
+<h2 id="compare">변경 전후</h2>
+<p>기존 원화를 유지하고 각 영웅의 공격 준비, 타격, 회복 시간을 조절했습니다. 일반 공격 열에서 무기 궤적과 탄환의 차이를 확인할 수 있습니다.</p>
+<p><a href="actions.png">12명 전체 동작표</a>　<a href="pre-rise/gallery.png">기준 작업본 도감</a>　<a href="pre-rise/desktop.png">기준 작업본 전장</a></p>
+<section id="pair"></section>
+<h2>대전과 설정</h2>
+<p>로컬 1대1은 같은 PC의 두 창에서 플레이합니다. 브라우저 프로필을 따로 사용해 두 명 모두 닉네임을 저장하면 점수가 기록됩니다. 화면에 표시되는 이름과 점수는 임시 서버의 테스트 기록입니다.</p>
+<section class="trio" id="extra"></section>
+<h2 id="balance">기본 대전 밸런스</h2>
+<!--results--><p>영웅별 교체 승률은 48.94~50.78%에서 49.26~51.35%로 바뀌었습니다. 각 버전에서 101,376경기를 실행했습니다. 공통 카드 7장에 다른 카드 1장을 넣고 진영을 교환했습니다. 보통과 어려움을 동수로 배정하고 무승부는 0.5승으로 계산했습니다.</p><div class="table"><table><thead><tr><th>영웅</th><th>이전</th><th>조정 후</th><th>보통</th><th>어려움</th><th>95% 오차 추정</th><th>체력</th><th>공격력</th></tr></thead><tbody><tr><td>실바</td><td>50.75%</td><td>50.15%</td><td>51.17%</td><td>49.14%</td><td>±1.03%p</td><td>114 → 111</td><td>23 → 22</td></tr>
+<tr><td>라칸</td><td>49.57%</td><td>49.26%</td><td>48.33%</td><td>50.19%</td><td>±1.03%p</td><td>159</td><td>47</td></tr>
+<tr><td>세린</td><td>49.80%</td><td>50.54%</td><td>48.77%</td><td>52.31%</td><td>±1.03%p</td><td>185</td><td>40</td></tr>
+<tr><td>에단</td><td>49.43%</td><td>50.07%</td><td>50.80%</td><td>49.34%</td><td>±1.03%p</td><td>721 → 731</td><td>77</td></tr>
+<tr><td>이서</td><td>50.46%</td><td>49.61%</td><td>49.65%</td><td>49.57%</td><td>±1.03%p</td><td>258 → 255</td><td>45</td></tr>
+<tr><td>오르칸</td><td>50.13%</td><td>50.27%</td><td>50.76%</td><td>49.77%</td><td>±1.03%p</td><td>1135 → 1142</td><td>133</td></tr>
+<tr><td>네리아</td><td>50.20%</td><td>50.20%</td><td>48.91%</td><td>51.50%</td><td>±1.03%p</td><td>136</td><td>32</td></tr>
+<tr><td>베른</td><td>50.05%</td><td>49.96%</td><td>51.75%</td><td>48.18%</td><td>±1.03%p</td><td>322 → 327</td><td>49</td></tr>
+<tr><td>무라딘</td><td>48.94%</td><td>49.47%</td><td>50.24%</td><td>48.70%</td><td>±1.03%p</td><td>719</td><td>76</td></tr>
+<tr><td>카이르</td><td>50.06%</td><td>49.53%</td><td>49.55%</td><td>49.50%</td><td>±1.03%p</td><td>409</td><td>58</td></tr>
+<tr><td>설아</td><td>50.78%</td><td>51.35%</td><td>50.33%</td><td>52.36%</td><td>±1.03%p</td><td>217</td><td>49</td></tr>
+<tr><td>볼트</td><td>49.81%</td><td>49.59%</td><td>49.76%</td><td>49.42%</td><td>±1.03%p</td><td>664 → 675</td><td>78</td></tr></tbody></table></div><!--end-->
+<p>두 진영을 바꿔가며 기본 대전에서 영웅별 교체 승률을 비교했습니다. <a href="balance.md">측정 결과 및 재현 방법</a>　<a href="balance.json">1차 기록</a>　<a href="balance-second.json">2차 기록</a></p>
+<p>실제 휴대폰 성능과 선택 규칙의 승률은 측정하지 않았습니다. 대전 영상은 게임을 일정 간격으로 캡처하고 같은 이벤트로 음향을 합성했습니다.</p>
+<script>
+function shot(section,file,title){
+ const figure=document.createElement('figure'),caption=document.createElement('figcaption')
+ const link=document.createElement('a'),img=new Image()
+ img.src=link.href=file+'.png';caption.textContent=img.alt=title
+ link.append(img);figure.append(caption,link);document.getElementById(section).append(figure)
+}
+;['별빛 균열','잿불 성채','서리 왕국','고대 정원','심연 사원'].forEach((name,i)=>shot('fields',i?'field-'+i:'mobile',name))
+for(const [file,label] of [['motion-0','무라딘 · 카이르 · 설아 · 볼트'],['motion-1','실바 · 라칸 · 세린 · 에단'],['motion-2','이서 · 오르칸 · 네리아 · 베른']]){
+ shot('pair','pre-strike/'+file,label+' · 이전')
+ shot('pair',file,label+' · 변경 후')
+}
+for(const [file,label] of [['modes','전투 준비'],['duel','로컬 대전'],['ranks','프로필과 순위']])shot('extra',file,label)
+</script></html>
