@@ -1,0 +1,360 @@
+{
+  "id": "rb_skeleton_swordsman",
+  "key": "skeleton_swordsman",
+  "name": "실바",
+  "foot": 152,
+  "clips": [
+    {
+      "direction": "south-east",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-east/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "south-east",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_attack/south-east/frame-00.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/south-east/frame-01.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/south-east/frame-02.png",
+          "ms": 78
+        }
+      ],
+      "impactFrame": 1
+    },
+    {
+      "direction": "south-east",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_skill/south-east/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-east/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-east/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-east/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-east/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-east/frame-05.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 4
+    },
+    {
+      "direction": "south-west",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/south-west/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "south-west",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_attack/south-west/frame-00.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/south-west/frame-01.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/south-west/frame-02.png",
+          "ms": 78
+        }
+      ],
+      "impactFrame": 1
+    },
+    {
+      "direction": "south-west",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_skill/south-west/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-west/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-west/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-west/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-west/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/south-west/frame-05.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 4
+    },
+    {
+      "direction": "north-east",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-east/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "north-east",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_attack/north-east/frame-00.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/north-east/frame-01.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/north-east/frame-02.png",
+          "ms": 78
+        }
+      ],
+      "impactFrame": 1
+    },
+    {
+      "direction": "north-east",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_skill/north-east/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-east/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-east/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-east/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-east/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-east/frame-05.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 4
+    },
+    {
+      "direction": "north-west",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_skeleton_swordsman/north-west/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "north-west",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_attack/north-west/frame-00.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/north-west/frame-01.png",
+          "ms": 78
+        },
+        {
+          "file": "rb_skeleton_swordsman_attack/north-west/frame-02.png",
+          "ms": 78
+        }
+      ],
+      "impactFrame": 1
+    },
+    {
+      "direction": "north-west",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_skeleton_swordsman_skill/north-west/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-west/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-west/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-west/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-west/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_skeleton_swordsman_skill/north-west/frame-05.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 4
+    }
+  ]
+}

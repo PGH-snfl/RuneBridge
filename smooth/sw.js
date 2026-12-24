@@ -1,0 +1,7 @@
+const cacheName='rune-bridge-arena-5b'
+self.oninstall=e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(['./','index.html','atlas.js','motion.js','pass0.webp','pass4.webp','art.js','game.js','audio.js','sim.js','online.js','manifest.webmanifest','icon.png','small.png','grove.webp','keeps.webp','unit0.webp','unit1.webp','unit2.webp','unit3.webp','unit4.webp','unit5.webp','unit6.webp','unit7.webp','faces.webp','cover.webp'])).then(()=>self.skipWaiting()))
+self.onactivate=e=>e.waitUntil(self.clients.claim())
+self.onfetch=e=>{
+ const u=new URL(e.request.url)
+ if(e.request.method==='GET'&&u.origin===self.location.origin&&!u.pathname.startsWith('/api/'))e.respondWith(caches.open(cacheName).then(c=>c.match(e.request)).then(hit=>hit||fetch(e.request)))
+}

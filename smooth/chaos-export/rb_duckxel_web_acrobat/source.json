@@ -1,0 +1,424 @@
+{
+  "id": "rb_duckxel_web_acrobat",
+  "key": "duckxel_web_acrobat",
+  "name": "세린",
+  "foot": 120,
+  "clips": [
+    {
+      "direction": "south-east",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-east/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "south-east",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-east/frame-00.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-east/frame-01.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-east/frame-02.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-east/frame-03.png",
+          "ms": 100
+        }
+      ],
+      "impactFrame": 2
+    },
+    {
+      "direction": "south-east",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-05.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-06.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-07.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-east/frame-08.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 7
+    },
+    {
+      "direction": "south-west",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/south-west/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "south-west",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-west/frame-00.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-west/frame-01.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-west/frame-02.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/south-west/frame-03.png",
+          "ms": 100
+        }
+      ],
+      "impactFrame": 2
+    },
+    {
+      "direction": "south-west",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-05.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-06.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-07.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/south-west/frame-08.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 7
+    },
+    {
+      "direction": "north-east",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-east/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "north-east",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-east/frame-00.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-east/frame-01.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-east/frame-02.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-east/frame-03.png",
+          "ms": 100
+        }
+      ],
+      "impactFrame": 2
+    },
+    {
+      "direction": "north-east",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-05.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-06.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-07.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-east/frame-08.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 7
+    },
+    {
+      "direction": "north-west",
+      "action": "walk",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-00.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-01.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-02.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-03.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-04.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-05.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-06.png",
+          "ms": 70
+        },
+        {
+          "file": "rb_duckxel_web_acrobat/north-west/frame-07.png",
+          "ms": 70
+        }
+      ]
+    },
+    {
+      "direction": "north-west",
+      "action": "attack",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-west/frame-00.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-west/frame-01.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-west/frame-02.png",
+          "ms": 100
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_attack/north-west/frame-03.png",
+          "ms": 100
+        }
+      ],
+      "impactFrame": 2
+    },
+    {
+      "direction": "north-west",
+      "action": "skill",
+      "frames": [
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-00.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-01.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-02.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-03.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-04.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-05.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-06.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-07.png",
+          "ms": 110
+        },
+        {
+          "file": "rb_duckxel_web_acrobat_skill/north-west/frame-08.png",
+          "ms": 110
+        }
+      ],
+      "impactFrame": 7
+    }
+  ]
+}
