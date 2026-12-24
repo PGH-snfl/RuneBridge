@@ -1,25 +1,72 @@
-# 룬브릿지 0.3
+# RuneBridge · 룬브릿지
 
-성채 경기장의 두 다리를 두고 싸우는 150초 판타지 전략 게임입니다. 개발 및 테스트 빌드입니다.
+두 다리의 수정을 두고 싸우는 150초 카드 전략 게임입니다. 영웅 12명 중 8명을 골라 덱을 짜고, 손패 4장에서 카드와 배치 위치를 정합니다. 영웅은 세 번째 공격마다 고유 궁극기를 사용합니다.
 
-## 실행
+**최신판은 [forge/](forge/)의 Astral AI입니다.** 루트의 `RuneBridge.html`과 `server.js`는 초기 2D판입니다.
 
-Node.js 20 이상에서 `node server.js`를 실행하고 http://127.0.0.1:8080/ 에 접속합니다. 추가 패키지는 필요 없습니다. 서버는 현재 PC만 허용합니다. 두 창에서 **1 대 1 매칭**을 누르면 실시간으로 대전합니다. 자세한 내용은 ONLINE.md에 있습니다.
+[최신 빌드](https://github.com/PGH-snfl/RuneBridge/releases/tag/astral-ai) · [대전 영상](forge/reviews/ai/match.mp4) · [조작법과 전투 규칙](forge/README.md) · [학습 기록](forge/ai/README.md) · [이전 버전](docs/BUILDS.md)
 
-설치 없이 AI와 대전하려면 RuneBridge.html을 최신 Chrome으로 엽니다. APK는 native/RuneBridge-debug.apk입니다. Android 및 iOS 개발 프로젝트에 관해서는 native/README.md를 참고하세요. 두 모바일 앱은 내장 웹 엔진으로 오프라인 버전을 구동합니다.
+<p align="center">
+  <img src="forge/reviews/lobby-mobile.png" alt="Astral 로비" width="30%">
+  <img src="forge/reviews/deck-mobile.png" alt="영웅 덱 편집" width="30%">
+  <img src="forge/reviews/ai/match.png" alt="학습 AI와의 전투" width="30%">
+</p>
 
-## 게임
+## 최신판 실행
 
-- 로비에서 AI 난이도를 선택합니다. 카드를 누르고 아래쪽 아군 진영을 누르거나 끌어 놓습니다. AI전은 첫 소환과 함께 시작됩니다. 서버 대전은 매칭 시 시작됩니다.
-- 덱 편집에서 두 카드를 차례로 선택해 순서를 교환합니다. 첫 줄이 시작 손패입니다. 숙련도는 완주한 AI전에서 해당 영웅을 소환한 누적 횟수의 제곱근을 내림한 값입니다. 능력치에는 영향이 없습니다.
-- 다리의 룬은 먼저 닿은 쪽에 에너지 2를 지급하며 25초마다 다시 나타납니다. 마지막 45초는 충전 속도가 두 배가 됩니다.
-- 영웅의 세 번째 공격은 스킬입니다. 적 본진 파괴 시 즉시 승리합니다. 시간 종료 시 남은 타워 수, 남은 체력 합 순으로 비교합니다.
-- 설정, 전적, 편성, 최근 완료한 AI전 8개가 브라우저의 로컬 저장소에 남습니다. 저장소를 지우면 사라집니다. 다시보기에서 속도 버튼으로 1·2·4배속을 전환합니다.
+Node.js 20 이상과 WebGL 2를 지원하는 브라우저가 필요합니다. 저장소를 내려받거나 릴리스의 `RuneBridge-Trained-AI.zip`을 풀고 아래 명령을 실행하세요. 게임 실행에는 별도 패키지 설치가 필요 없습니다.
 
-## 설계와 빌드
+```sh
+cd forge
+node server.cjs
+```
 
-- sim.js는 초당 30번 계산하는 공용 전투 로직입니다. 카드 수치는 deck, 고유 능력은 skills 및 impact에 있습니다. AI 에너지 회복 배율은 0.72, 0.90, 1.00입니다. PvP는 양쪽 모두 1.00입니다. 초기 난수와 입력 시점을 기록해 재현합니다. 전투 로직 버전이 바뀌면 기존 다시보기 결과가 달라질 수 있습니다.
-- game.js가 터치 입력, 로비, 전투, 저장, 다시보기를 담당합니다. art.js는 Canvas 2D, audio.js는 Web Audio로 작동합니다. 서버와 클라이언트는 server.js와 online.js입니다.
-- 원본 PNG와 배포용 WebP를 함께 제공합니다. unit0부터 unit7까지 각 3행 6열이며 열 순서는 걷기 두 장, 공격 준비 및 타격, 스킬 충전 및 발동입니다. faces는 4열 2행입니다. 정면, 오른쪽, 후면을 그렸고 왼쪽은 오른쪽을 반전합니다. 덱 편집에서 양쪽 화살표로 시점을 바꿉니다. 원본 시트를 교체하면 ImageMagick을 설치한 환경에서 node atlas.cjs로 좌표표를 갱신하세요.
-- 웹 변경 시 sw.js의 캐시 버전을 올리고 `python3 package.py`로 단일 HTML과 소스 ZIP을 생성합니다. 그 다음 `bash native/build.sh`로 APK를 만듭니다. 기존 버전은 backup/v2.zip에 보관했습니다.
-- `node sim.test.js`, `node server.test.js`, `node bench.cjs`로 검증합니다. browser.test.cjs와 capture.cjs는 별도로 설치된 Playwright 및 Chrome, 실행 중인 로컬 서버가 필요합니다. CHROME 환경 변수로 실행 파일을 지정할 수 있습니다. capture.cjs는 아이콘과 /tmp/rb.webm을 생성합니다.
+[로컬 게임 열기](http://127.0.0.1:8084/) → 설정에서 AI 난이도 선택 → 전투 시작 → 다리 아래 아군 진영에 첫 카드 배치.
+
+- **플레이 모드**는 AI 대전, 자유 연습, 전투 훈련, 같은 PC 두 창의 로컬 1대1입니다. 마지막 AI 대전을 다시 볼 수 있습니다.
+- **전장 5개**의 추가 효과와 영웅 상성은 전투 준비에서 켤 수 있습니다. 심연 사원에서 순간이동을 켜면 전용 모델을 씁니다.
+- **개발 범위**는 로컬 웹 게임입니다. 인터넷 매칭과 계정 복구는 지원하지 않습니다. 저장된 설정과 AI 리플레이는 해당 브라우저에 남습니다.
+
+## 개발 지도
+
+| 작업 | 시작 파일과 자료 |
+|---|---|
+| 전투와 밸런스 | [전투 엔진](forge/sim.js) · [영웅 교체 실험](forge/balance.mjs) · [기존 AI 기준 보고서](forge/reviews/balance.md) |
+| 화면과 애니메이션 | [전투 화면](forge/main.js) · [전장](forge/world.js) · [영웅](forge/units.js) · [원화](forge/art/) |
+| 덱과 대전 | [로비](forge/lobby.js) · [전장 선택](forge/rise.js) · [로컬 서버](forge/server.cjs) |
+| AI | [판단 로직](forge/ai/policy.js) · [가중치](forge/ai/model.js) · [재학습 방법](forge/ai/README.md) |
+| 검증 | [화면과 영상](forge/reviews/) · [학습 AI 평가](forge/reviews/ai/validation.json) · [전략 편향 분석](docs/RESEARCH.md) |
+
+## 학습 AI와 실험 결과
+
+총 73,456경기로 기본 전략과 순간이동 전용 모델을 학습했습니다. 브라우저에서 현재 전황에 맞춰 배치와 대기를 결정하며, 경기 중 가중치는 고정됩니다. 상대 손패와 에너지는 입력에서 제외합니다.
+
+별도 평가 18,600경기 중 기본 규칙에서 어려움 모델은 기존 어려움 AI를 상대로 4,000전 3,887승을 기록했습니다. 이 수치는 사람 상대 승률을 의미하지 않습니다. [후속 41,600경기](docs/RESEARCH.md)에서 실바 선호와 세린의 낮은 사용률도 확인했습니다.
+
+## 빠른 검증
+
+저장소 전체를 받은 경우 `forge/`에서 실행합니다. 마지막 명령은 이전 버전인 `pixel/`이 필요합니다.
+
+```sh
+node simulation.test.mjs
+node ai/test.mjs
+node compare.mjs
+```
+
+브라우저 검사는 [개발 검증 안내](forge/README.md#개발-검증)를 따르세요. [브라우저 대전 기록](forge/reviews/ai/browser.json)에는 실제 AI 명령과 재생 결과가 담겨 있습니다.
+
+## 개발 이력
+
+| 버전 | 위치 | 로컬 포트 |
+|---|---|---:|
+| Astral AI · 3D 웹 | [forge](forge/README.md) | 8084 |
+| 0.11 · Pixel | [pixel](pixel/README.md) | 8083 |
+| 0.6 · Reforged | [reforged](reforged/README.md) | 8082 |
+| 0.5 · Smooth | [smooth](smooth/README.md) | 8081 |
+| 0.3 · 초기 웹 | [루트 프로젝트 안내](README-v0.3.md) | 8080 |
+
+[초기 실험 파일](backup/)과 [모바일 빌드 안내](native/README.md)를 보존했습니다. 이전 문서에 나오는 ZIP과 APK는 [빌드 대조표](docs/BUILDS.md)에서 받으세요. Android 테스트 앱은 이전 2D판입니다.
+
+## 자료 관리
+
+개인 대전 프로필, 계정 키와 서명 키는 커밋하지 않습니다. [Three.js](forge/vendor/LICENSE), [주아](forge/Jua-OFL.txt), [나눔](forge/Nanum-OFL.txt)의 라이선스는 해당 파일을 참고하세요. 제공된 캐릭터와 외부 자료는 재배포 전에 권리 범위를 확인하세요.
