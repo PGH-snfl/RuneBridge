@@ -1,0 +1,25 @@
+# Local identities, credentials, editor and browser state
+.duel-profiles.json*
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.key
+*.pem
+*.p12
+local.properties
+.aws/
+.agents/
+.codex/
+.playwright-mcp/
+.DS_Store
+node_modules/
+*.log
+__pycache__/
+*.pyc
+
+# Packaged builds live under GitHub Releases
+*.apk
+*.zip
+!forge/reviews/ai/strategy-20261223/study.zip
